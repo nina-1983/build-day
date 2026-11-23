@@ -37,6 +37,12 @@
   --mid: #4a5568;
   --white: #fafaf9;
   --off-white: #f5f4f2;
+  --everglade: #004D4D;
+  --everglade-deep: #003838;
+  --yvonne-bg: #F9F8F6;
+  --yvonne-text: #1F2323;
+  --yvonne-text-muted: #4A4F4F;
+  --yvonne-line: #DCDFE6;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -198,6 +204,17 @@ body {
 }
 .link-item.featured .link-arrow { color: var(--yellow); }
 .link-item.featured:hover { box-shadow: 0 4px 16px rgba(244,200,44,0.28); }
+.link-item.featured-yvonne {
+  border: 1.5px solid var(--everglade-deep);
+  border-left: 4px solid var(--everglade-deep);
+  background: linear-gradient(135deg, var(--everglade), var(--everglade-deep));
+  margin-top: 6px;
+  color: var(--yvonne-bg);
+}
+.link-item.featured-yvonne .link-label { color: var(--yvonne-bg); }
+.link-item.featured-yvonne .link-sub { color: rgba(249,248,246,0.74); }
+.link-item.featured-yvonne .link-arrow { color: var(--yvonne-bg); }
+.link-item.featured-yvonne:hover { box-shadow: 0 4px 16px rgba(0,77,77,0.35); }
 .featured-badge {
   position: absolute;
   top: -9px;
@@ -210,6 +227,10 @@ body {
   text-transform: uppercase;
   padding: 4px 10px;
   border-radius: 100px;
+}
+.featured-badge.badge-yvonne {
+  background: var(--yvonne-bg);
+  color: var(--everglade-deep);
 }
 .link-item:nth-child(odd):hover {
   box-shadow: 0 4px 16px rgba(133,208,205,0.22);
@@ -347,8 +368,9 @@ body {
   <!-- LINKS -->
   <div class="links">
 
-    <!-- Meet Yvonne -->
-    <a href="https://www.meet-ada-ai.co.uk/yvonne" target="_blank" rel="noopener" class="link-item pink pop-in" style="animation-delay:0.25s;">
+    <!-- Meet Yvonne (featured) -->
+    <a href="https://www.meet-ada-ai.co.uk/yvonne" target="_blank" rel="noopener" class="link-item featured-yvonne pop-in" style="animation-delay:0.25s;">
+      <span class="featured-badge badge-yvonne">Featured</span>
       <div class="link-text">
         <span class="link-label">Meet Yvonne</span>
         <span class="link-sub">£27. Your 2027 planner, built in 20 minutes.</span>
@@ -356,9 +378,8 @@ body {
       <span class="link-arrow">→</span>
     </a>
 
-    <!-- Newsletter (featured) -->
-    <a href="https://www.nina-mistry.com/newsletter-get-ahead" target="_blank" rel="noopener" class="link-item featured pop-in" style="animation-delay:0.32s;">
-      <span class="featured-badge">Featured</span>
+    <!-- Newsletter -->
+    <a href="https://www.nina-mistry.com/newsletter-get-ahead" target="_blank" rel="noopener" class="link-item pink pop-in" style="animation-delay:0.32s;">
       <div class="link-text">
         <span class="link-label">The Get Ahead Edition</span>
         <span class="link-sub">£750. Three months of newsletters, built and sent for you.</span>
