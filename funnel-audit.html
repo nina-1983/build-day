@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Funnel Audit | Nina Mistry</title>
+  <meta name="description" content="12 free audits before Christmas. Nina clicks through your website, sales pages, emails and sign-ups like a brand-new client, then sends you a private video of what she'd do first." />
+  <!-- SHARE PREVIEW. Upload og-funnel-audit.jpg to your site root. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nina Mistry" />
+  <meta property="og:title" content="Fancy my brain on your business before 2027? 12 free audits" />
+  <meta property="og:description" content="Advent of Audits: I'll click through everything a new client sees, from your website to the email they get after they pay, and send you a private video of what I'd do first." />
+  <meta property="og:url" content="https://nina-mistry.com/funnel-audit" />
+  <meta property="og:image" content="https://nina-mistry.com/og-funnel-audit.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Advent of Audits: Is your funnel ready for 2027? With Nina Mistry reading through a notebook" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://nina-mistry.com/og-funnel-audit.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal: #85d0cd;
+      --blue: #326ab3;
+      --periwinkle: #6783c2;
+      --yellow: #f4c82c;
+      --blush: #f9d8da;
+      --dark: #1c2b3a;
+      --mid: #4a5568;
+      --white: #fafaf9;
+      --off-white: #f5f4f2;
+    }
+
+    html, body {
+      min-height: 100%;
+      font-family: 'Gotham', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--dark);
+      background: var(--off-white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 40px;
+      background: rgba(250,250,249,0.92);
+      border-bottom: 1px solid rgba(133,208,205,0.25);
+      backdrop-filter: blur(8px);
+      position: sticky; top: 0; z-index: 10;
+    }
+    .nav-logo { font-size: 13px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+    .nav-logo span { font-weight: 400; color: var(--mid); }
+    .nav-back { font-size: 13px; color: var(--blue); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+    .nav-back:hover { text-decoration: underline; }
+
+    .container { max-width: 680px; margin: 0 auto; padding: 60px 24px 80px; }
+
+    header { margin-bottom: 40px; }
+    .tag {
+      font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 16px;
+      border-left: 2px solid var(--teal); padding-left: 12px;
+    }
+    h1 {
+      font-family: 'Bodoni Moda', Georgia, serif;
+      font-size: clamp(44px, 9vw, 64px); font-weight: 700; line-height: 1.05;
+      margin-bottom: 20px;
+    }
+    h1 em { font-style: italic; font-weight: 400; color: var(--blue); }
+    .sub { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 520px; }
+    .sub + .sub { margin-top: 12px; }
+    .signoff { font-family: 'Bodoni Moda', Georgia, serif; font-style: italic; font-size: 18px; margin-top: 16px; }
+
+    .card {
+      background: var(--white); border-radius: 8px; padding: 48px;
+      box-shadow: 0 4px 24px rgba(28,43,58,0.07);
+      border: 1px solid rgba(133,208,205,0.2);
+      position: relative; overflow: hidden;
+    }
+    .card-accent {
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--teal) 0%, var(--blue) 50%, var(--periwinkle) 100%);
+    }
+
+    .form-section { margin-bottom: 40px; }
+    .section-title {
+      font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--mid); margin-bottom: 24px; padding-bottom: 12px;
+      border-bottom: 1px solid rgba(133,208,205,0.3);
+    }
+    .field { margin-bottom: 28px; }
+    .q {
+      display: block; font-size: 15px; font-weight: 600; color: var(--dark);
+      margin-bottom: 6px; line-height: 1.45;
+    }
+    .hint { display: block; font-size: 13px; color: var(--mid); margin-bottom: 12px; line-height: 1.5; }
+    .q + .options, .q + input, .q + textarea { margin-top: 6px; }
+
+    input[type=text], input[type=email], textarea {
+      width: 100%; padding: 12px 14px;
+      border: 1.5px solid #dde3ea; border-radius: 6px;
+      font-size: 16px; color: var(--dark); background: var(--white);
+      font-family: inherit; outline: none; appearance: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    input:focus, textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(133,208,205,0.2); }
+    textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+
+    /* Tick-box and choice options */
+    .options { display: grid; gap: 8px; }
+    .options.two { grid-template-columns: 1fr 1fr; }
+    .opt { position: relative; }
+    .opt input { position: absolute; opacity: 0; pointer-events: none; }
+    .opt span {
+      display: block; padding: 12px 14px 12px 42px;
+      border: 1.5px solid #dde3ea; border-radius: 6px;
+      font-size: 14px; color: var(--dark); background: var(--white);
+      cursor: pointer; position: relative; line-height: 1.4;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .opt span::before {
+      content: ""; position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+      width: 16px; height: 16px; border: 1.5px solid #b7c1cc; border-radius: 50%;
+      background: var(--white); transition: all 0.2s;
+    }
+    .opt input[type=checkbox] + span::before { border-radius: 4px; }
+    .opt span:hover { border-color: var(--teal); }
+    .opt input:checked + span { border-color: var(--blue); background: rgba(50,106,179,0.05); }
+    .opt input:checked + span::before {
+      border-color: var(--blue); background: var(--blue);
+      box-shadow: inset 0 0 0 3px var(--white);
+    }
+    .opt input:focus-visible + span { box-shadow: 0 0 0 3px rgba(133,208,205,0.35); }
+
+    .inline-check { margin-top: 10px; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    .error-box {
+      padding: 14px 16px; background: #fff4f5; border: 1.5px solid var(--blush);
+      border-radius: 6px; font-size: 14px; color: #c0392b; margin-bottom: 32px; display: none;
+    }
+    .error-box.visible { display: block; }
+
+    .form-footer { padding-top: 32px; border-top: 1px solid var(--off-white); margin-top: 8px; }
+    .btn-primary {
+      width: 100%; padding: 16px 32px; background: var(--blue); color: white;
+      border: none; border-radius: 6px; font-size: 13px; font-weight: 600;
+      letter-spacing: 0.8px; text-transform: uppercase; cursor: pointer; font-family: inherit;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover:not(:disabled) { background: #2558a0; transform: translateY(-2px); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+    .small-print { font-size: 12px; color: var(--mid); text-align: center; margin-top: 14px; line-height: 1.5; }
+
+    .success-state { padding: 40px 0 16px; text-align: center; display: none; }
+    .success-state.visible { display: block; }
+    .success-circle {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--teal), var(--blue));
+      margin: 0 auto 28px; display: flex; align-items: center; justify-content: center;
+      animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    .success-circle svg .check { stroke-dasharray: 40; stroke-dashoffset: 40; animation: drawCheck 0.4s ease 0.4s forwards; }
+    .success-title {
+      font-family: 'Bodoni Moda', Georgia, serif; font-size: 44px; font-style: italic; font-weight: 400;
+      margin-bottom: 12px; opacity: 0; animation: fadeUp 0.5s ease 0.3s forwards;
+    }
+    .success-msg {
+      font-size: 15px; color: var(--mid); line-height: 1.7; max-width: 420px; margin: 0 auto;
+      opacity: 0; animation: fadeUp 0.5s ease 0.5s forwards;
+    }
+    .success-msg + .success-msg { margin-top: 12px; }
+
+    @keyframes popIn { 0% { transform: scale(0); opacity: 0; } 60% { transform: scale(1.15); } 100% { transform: scale(1); opacity: 1; } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drawCheck { from { stroke-dashoffset: 40; } to { stroke-dashoffset: 0; } }
+
+    /* ---------- Festive touches ---------- */
+    :root { --gold: #e8c468; --gold-soft: #f3e2b0; }
+    body {
+      background:
+        radial-gradient(circle at 12% 8%, rgba(232,196,104,0.14) 0, transparent 32%),
+        radial-gradient(circle at 88% 4%, rgba(249,216,218,0.55) 0, transparent 30%),
+        var(--off-white);
+    }
+    #snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+    nav, .container { position: relative; z-index: 1; }
+    .tag.festive { color: #b8913a; border-left-color: var(--gold); }
+    .tag.festive::after { content: " ✦"; color: var(--gold); }
+
+    .advent {
+      background: var(--dark); color: var(--white);
+      border-radius: 8px; padding: 32px 32px 28px; margin: 36px 0 32px;
+      position: relative; overflow: hidden;
+      box-shadow: 0 8px 30px rgba(28,43,58,0.18);
+    }
+    .advent::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image:
+        radial-gradient(1.5px 1.5px at 8% 20%, rgba(232,196,104,0.9), transparent),
+        radial-gradient(1px 1px at 22% 78%, rgba(250,250,249,0.7), transparent),
+        radial-gradient(1.5px 1.5px at 47% 12%, rgba(250,250,249,0.6), transparent),
+        radial-gradient(1px 1px at 68% 84%, rgba(232,196,104,0.8), transparent),
+        radial-gradient(1.5px 1.5px at 91% 30%, rgba(250,250,249,0.7), transparent),
+        radial-gradient(1px 1px at 80% 8%, rgba(232,196,104,0.7), transparent);
+    }
+    .advent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; position: relative; }
+    .advent-title { font-family: 'Bodoni Moda', Georgia, serif; font-size: 26px; font-weight: 500; line-height: 1.15; }
+    .advent-title em { font-style: italic; color: var(--gold); font-weight: 400; }
+    .advent-count { font-size: 12px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: var(--gold-soft); white-space: nowrap; }
+    .advent-count strong { font-family: 'Bodoni Moda', Georgia, serif; font-size: 30px; color: var(--gold); letter-spacing: 0; margin-right: 4px; }
+
+    .doors { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; position: relative; }
+    .door {
+      aspect-ratio: 1 / 1.1; border-radius: 6px;
+      border: 1.5px solid rgba(232,196,104,0.55);
+      background: linear-gradient(160deg, rgba(250,250,249,0.08), rgba(250,250,249,0.02));
+      display: flex; align-items: center; justify-content: center; position: relative;
+      font-family: 'Bodoni Moda', Georgia, serif; font-size: 22px; color: var(--gold-soft);
+      transition: background 0.4s, border-color 0.4s, transform 0.4s;
+    }
+    .door.taken { background: var(--blush); border-color: var(--blush); color: rgba(28,43,58,0.35); }
+    .door.taken::before, .door.taken::after {
+      content: ""; position: absolute; width: 62%; height: 2px; border-radius: 2px;
+      background: #c0392b; opacity: 0.75;
+    }
+    .door.taken::before { transform: rotate(45deg); }
+    .door.taken::after { transform: rotate(-45deg); }
+    .door.just-taken { animation: doorShut 0.7s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .door.loading { opacity: 0.4; }
+    @keyframes doorShut { 0% { transform: scale(1); } 40% { transform: scale(1.18) rotate(-4deg); } 100% { transform: scale(1); } }
+
+    .advent-note { margin-top: 18px; font-size: 13px; color: rgba(250,250,249,0.72); line-height: 1.6; position: relative; }
+    .advent.full .advent-note { color: var(--gold-soft); }
+
+    @media (prefers-reduced-motion: reduce) { #snow { display: none; } .door.just-taken { animation: none; } }
+
+    @media (max-width: 600px) {
+      .advent { padding: 24px 18px 22px; }
+      .advent-head { flex-direction: column; gap: 6px; }
+      .doors { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      .nav-logo { font-size: 11px; }
+      .nav-back { font-size: 13px; }
+      .card { padding: 28px 20px; }
+      .options.two { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<nav>
+  <span class="nav-logo">Nina Mistry <span>| Done Without You</span></span>
+  <a href="https://nina-mistry.com" class="nav-back">← Back to site</a>
+</nav>
+
+<div class="container">
+  <header>
+    <p class="tag festive">Advent of Audits</p>
+    <h1>Fancy my brain on your business before <em>2027?</em></h1>
+    <p class="sub">You've built the offers, the website, the list and the sales pages. You've got plans for next year. Before you launch the next thing, let me have a good nosy at everything a new client sees and clicks.</p>
+    <p class="sub">I'll go through it like a brand-new client would: landing on your website, signing up, booking, paying, and waiting for the email that comes next. Then I'll send you a private video showing what I'd keep, what I think is FRICKING amazing, and the first thing I'd sort if it were my business.</p>
+    <p class="sub">It's for business owners who already have clients and something to sell. If your setup was built for an older version of your business, even better. That's where the good stuff hides.</p>
+    <p class="sub">12 audits, one for each door below. When they're gone, that's it for this round.</p>
+    <p class="signoff">Nina x</p>
+
+    <div class="advent" id="advent" aria-live="polite">
+      <div class="advent-head">
+        <p class="advent-title">Your <em>advent</em> of audits</p>
+        <p class="advent-count"><strong id="spots-left">12</strong><span id="spots-label">of 12 left</span></p>
+      </div>
+      <div class="doors" id="doors"></div>
+      <p class="advent-note" id="advent-note">Every time someone claims an audit, a door gets crossed off.</p>
+    </div>
+  </header>
+
+  <div class="card">
+    <div class="card-accent"></div>
+
+    <div class="error-box" id="error-box" role="alert">Something went wrong and your answers didn't send. Please try again, or message me on Instagram.</div>
+
+    <form id="audit-form" novalidate>
+      <div class="hp" aria-hidden="true">
+        <label>Leave this empty <input type="text" name="website_url" tabindex="-1" autocomplete="off" /></label>
+      </div>
+
+      <!-- Section 1 -->
+      <div class="form-section">
+        <p class="section-title">About you</p>
+        <div class="field">
+          <label class="q" for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label class="q" for="email">Your email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label class="q" for="handle">Your Instagram or LinkedIn handle</label>
+          <input type="text" id="handle" name="handle" placeholder="@yourhandle" />
+        </div>
+        <div class="field">
+          <label class="q" for="business">In one sentence, what do you do and who do you do it for?</label>
+          <input type="text" id="business" name="business" required />
+        </div>
+        <div class="field">
+          <label class="q" for="mainOffer">What's the main thing you're selling right now?</label>
+          <span class="hint">The name and the price is perfect.</span>
+          <input type="text" id="mainOffer" name="mainOffer" required />
+        </div>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="form-section">
+        <p class="section-title">What's coming up</p>
+        <div class="field">
+          <label class="q" for="comingUp">What's the next thing you're launching, opening or selling, and roughly when?</label>
+          <span class="hint">A new programme, a membership opening, a January launch, a sale. A rough month is perfect. This is how I'll decide what to look at first.</span>
+          <textarea id="comingUp" name="comingUp"></textarea>
+        </div>
+      </div>
+
+      <!-- Section 2b -->
+      <div class="form-section">
+        <p class="section-title">Where should I click?</p>
+        <div class="field">
+          <label class="q" for="links">Paste the links people use to find you, sign up, book or buy</label>
+          <span class="hint">Your website, freebie page, sales page, booking page, payment link, link in bio. If you're not sure it counts, paste it anyway.</span>
+          <textarea id="links" name="links" placeholder="One link per line"></textarea>
+          <label class="opt inline-check"><input type="checkbox" name="noFunnelYet" id="noFunnelYet" /><span>I don't have any of these yet</span></label>
+        </div>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="form-section">
+        <p class="section-title">How it works right now</p>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">Where do most new people find you?</legend>
+          <span class="hint">Tick all that apply.</span>
+          <div class="options two">
+            <label class="opt"><input type="checkbox" name="whereFound" value="Instagram" /><span>Instagram</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="LinkedIn" /><span>LinkedIn</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Facebook groups" /><span>Facebook groups</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Networking or events" /><span>Networking or events</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Referrals" /><span>Referrals and word of mouth</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Podcasts or guest spots" /><span>Podcasts, summits or guest spots</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Google or website" /><span>Google or my website</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Ads" /><span>Ads</span></label>
+            <label class="opt"><input type="checkbox" name="whereFound" value="Not sure" /><span>Honestly, I'm not sure</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">When someone new finds you, what's the first thing you want them to do?</legend>
+          <div class="options">
+            <label class="opt"><input type="radio" name="firstStep" value="Follow me" /><span>Follow me</span></label>
+            <label class="opt"><input type="radio" name="firstStep" value="Download my freebie" /><span>Download my freebie</span></label>
+            <label class="opt"><input type="radio" name="firstStep" value="Book a call" /><span>Book a call</span></label>
+            <label class="opt"><input type="radio" name="firstStep" value="Buy something" /><span>Buy something</span></label>
+            <label class="opt"><input type="radio" name="firstStep" value="Join my free community" /><span>Join my free community</span></label>
+            <label class="opt"><input type="radio" name="firstStep" value="Never thought about it" /><span>I've never really thought about it</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">When someone downloads your freebie, what happens next?</legend>
+          <div class="options">
+            <label class="opt"><input type="radio" name="afterFreebie" value="Freebie and that is it" /><span>They get the freebie and that's it</span></label>
+            <label class="opt"><input type="radio" name="afterFreebie" value="A couple of emails then normal emails" /><span>A couple of emails, then they join my normal emails</span></label>
+            <label class="opt"><input type="radio" name="afterFreebie" value="Welcome sequence to an offer" /><span>A welcome sequence that leads them to an offer</span></label>
+            <label class="opt"><input type="radio" name="afterFreebie" value="No freebie" /><span>I don't have a freebie</span></label>
+            <label class="opt"><input type="radio" name="afterFreebie" value="Not sure" /><span>I set it up ages ago and I'm not totally sure</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">When did you last sign up, book or buy from yourself, like a brand-new client would?</legend>
+          <div class="options two">
+            <label class="opt"><input type="radio" name="lastWalked" value="Last month" /><span>In the last month</span></label>
+            <label class="opt"><input type="radio" name="lastWalked" value="Last 6 months" /><span>In the last 6 months</span></label>
+            <label class="opt"><input type="radio" name="lastWalked" value="Over a year ago" /><span>Over a year ago</span></label>
+            <label class="opt"><input type="radio" name="lastWalked" value="Never" /><span>Never</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">How often do you email your list?</legend>
+          <div class="options">
+            <label class="opt"><input type="radio" name="emailFrequency" value="Every week" /><span>Every week</span></label>
+            <label class="opt"><input type="radio" name="emailFrequency" value="A few times a month" /><span>A few times a month</span></label>
+            <label class="opt"><input type="radio" name="emailFrequency" value="Mostly when launching" /><span>Mostly when I'm launching</span></label>
+            <label class="opt"><input type="radio" name="emailFrequency" value="Hardly ever" /><span>Hardly ever</span></label>
+            <label class="opt"><input type="radio" name="emailFrequency" value="No list yet" /><span>I don't have a list yet</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">When someone shows interest but doesn't buy, do you follow up?</legend>
+          <span class="hint">Like visiting your sales page, coming to your masterclass, or sending you a DM.</span>
+          <div class="options two">
+            <label class="opt"><input type="radio" name="followUp" value="Automated" /><span>Yes, it's automated</span></label>
+            <label class="opt"><input type="radio" name="followUp" value="When I remember" /><span>Yes, when I remember</span></label>
+            <label class="opt"><input type="radio" name="followUp" value="Not really" /><span>Not really</span></label>
+            <label class="opt"><input type="radio" name="followUp" value="Did not know I could" /><span>I didn't know I could</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">Roughly how many new people joined your email list in the last 30 days?</legend>
+          <span class="hint">"No idea" is fine. It tells me something too.</span>
+          <div class="options two">
+            <label class="opt"><input type="radio" name="newSubscribers" value="0 to 10" /><span>0 to 10</span></label>
+            <label class="opt"><input type="radio" name="newSubscribers" value="11 to 50" /><span>11 to 50</span></label>
+            <label class="opt"><input type="radio" name="newSubscribers" value="51 to 100" /><span>51 to 100</span></label>
+            <label class="opt"><input type="radio" name="newSubscribers" value="100+" /><span>100+</span></label>
+            <label class="opt"><input type="radio" name="newSubscribers" value="No idea" /><span>No idea</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="q" for="dropOff">Is there anything you suspect isn't working, or that a client has mentioned?</label>
+          <span class="hint">A button someone said was broken, an email people say they never got, the payment bit you do by hand.</span>
+          <textarea id="dropOff" name="dropOff"></textarea>
+        </div>
+
+        <div class="field">
+          <label class="q" for="fixOneThing">If one thing behind the scenes could be sorted before 2027, what would it be?</label>
+          <textarea id="fixOneThing" name="fixOneThing"></textarea>
+        </div>
+      </div>
+
+      <!-- Section 4 -->
+      <div class="form-section">
+        <p class="section-title">Your audit</p>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">If I spot something I could build or sort for you, are you happy for me to tell you how we could work together?</legend>
+          <div class="options two">
+            <label class="opt"><input type="radio" name="openToOffer" value="Yes tell me" /><span>Yes, tell me</span></label>
+            <label class="opt"><input type="radio" name="openToOffer" value="Just the audit" /><span>No thanks, just the audit please</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:0">
+          <legend class="q">Where should I send your audit?</legend>
+          <div class="options">
+            <label class="opt"><input type="radio" name="sendVia" value="Email" /><span>Email</span></label>
+            <label class="opt"><input type="radio" name="sendVia" value="Instagram DM" /><span>Instagram DM</span></label>
+            <label class="opt"><input type="radio" name="sendVia" value="LinkedIn DM" /><span>LinkedIn DM</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="q" for="anythingElse">Anything else you want me to know before I have a nosy?</label>
+          <span class="hint">Optional.</span>
+          <textarea id="anythingElse" name="anythingElse"></textarea>
+        </div>
+      </div>
+
+      <div class="form-footer">
+        <button type="submit" class="btn-primary" id="submit-btn">Claim my door</button>
+        <p class="small-print">By sending this you're happy for me to email you about your audit and send you For Funnel's Sake!, my weekly email, every Monday. Unsubscribe any time. <a href="https://nina-mistry.com/privacy" style="color:inherit; text-decoration:underline;">Privacy policy</a>.</p>
+      </div>
+    </form>
+
+    <div class="success-state" id="success-state" aria-live="polite">
+      <div class="success-circle">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <path class="check" d="M6 16l7 7L26 9" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <h2 class="success-title">You're in.</h2>
+      <p class="success-msg">I'll click through everything properly and send your private video within 5 working days.</p>
+      <p class="success-msg">Keep an eye on <span id="send-via-text">your inbox</span>. And if you've got a mince pie nearby, now's the time.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Absolute URL so this form also works if pasted into a Systeme page on nina-mistry.com
+  const ENDPOINT = 'https://nina-client-onboarding.vercel.app/api/funnel-audit';
+  const BUTTON_TEXT = 'Claim my door';
+  const BUTTON_TEXT_FULL = 'Put me first in line';
+
+  const form = document.getElementById('audit-form');
+  const submitBtn = document.getElementById('submit-btn');
+  const errorBox = document.getElementById('error-box');
+  const successState = document.getElementById('success-state');
+
+  // ---------- Advent calendar ----------
+  let spots = null;
+  const doorsEl = document.getElementById('doors');
+
+  function renderDoors(taken, total, animateLast) {
+    spots = { taken, total, left: total - taken };
+    doorsEl.innerHTML = '';
+    for (let i = 1; i <= total; i++) {
+      const d = document.createElement('div');
+      const isTaken = i <= taken;
+      d.className = 'door' + (isTaken ? ' taken' : '') + (animateLast && i === taken ? ' just-taken' : '');
+      d.textContent = i;
+      d.setAttribute('aria-label', 'Audit ' + i + (isTaken ? ', taken' : ', available'));
+      doorsEl.appendChild(d);
+    }
+    const left = total - taken;
+    document.getElementById('spots-left').textContent = left;
+    document.getElementById('spots-label').textContent = 'of ' + total + ' left';
+    const advent = document.getElementById('advent');
+    const note = document.getElementById('advent-note');
+    advent.classList.toggle('full', left === 0);
+    if (left === 0) {
+      note.textContent = 'All 12 doors are open. Fill this in anyway and you\'ll be first in line for the next round.';
+      submitBtn.textContent = BUTTON_TEXT_FULL;
+    } else if (left <= 3) {
+      note.textContent = left + ' door' + (left === 1 ? '' : 's') + ' left this round.';
+    } else {
+      note.textContent = 'Every time someone claims an audit, a door gets crossed off.';
+    }
+  }
+
+  // Show 12 closed doors straight away, then update with the live count.
+  (function () {
+    for (let i = 1; i <= 12; i++) {
+      const d = document.createElement('div');
+      d.className = 'door loading';
+      d.textContent = i;
+      doorsEl.appendChild(d);
+    }
+    fetch(ENDPOINT, { cache: 'no-store' })
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(d => renderDoors(d.taken, d.total, false))
+      .catch(() => doorsEl.querySelectorAll('.door').forEach(el => el.classList.remove('loading')));
+  })();
+
+  // ---------- Gentle snowfall ----------
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const c = document.getElementById('snow');
+    const ctx = c.getContext('2d');
+    let flakes = [];
+    function size() {
+      c.width = window.innerWidth; c.height = window.innerHeight;
+      const n = Math.round(Math.min(60, c.width / 22));
+      flakes = Array.from({ length: n }, () => ({
+        x: Math.random() * c.width, y: Math.random() * c.height,
+        r: Math.random() * 1.8 + 0.8, s: Math.random() * 0.4 + 0.2, w: Math.random() * Math.PI * 2,
+      }));
+    }
+    function tick() {
+      ctx.clearRect(0, 0, c.width, c.height);
+      flakes.forEach(f => {
+        f.y += f.s; f.w += 0.01; f.x += Math.sin(f.w) * 0.25;
+        if (f.y > c.height + 4) { f.y = -4; f.x = Math.random() * c.width; }
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(103,131,194,0.22)'; ctx.fill();
+      });
+      requestAnimationFrame(tick);
+    }
+    size(); window.addEventListener('resize', size); tick();
+  })();
+
+  function val(name) {
+    const el = form.elements[name];
+    return el ? String(el.value || '').trim() : '';
+  }
+  function checked(name) {
+    const el = form.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : '';
+  }
+  function allChecked(name) {
+    return Array.from(form.querySelectorAll('input[name="' + name + '"]:checked')).map(el => el.value);
+  }
+
+  function showError(msg) {
+    errorBox.textContent = msg;
+    errorBox.classList.add('visible');
+    errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    errorBox.classList.remove('visible');
+
+    const missing = ['name', 'email', 'business', 'mainOffer'].find(n => !val(n));
+    if (missing) {
+      showError('Just need your name, email, what you do and your main offer, then you\'re good to go.');
+      form.elements[missing].focus();
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) {
+      showError('That email doesn\'t look quite right. Could you check it?');
+      form.elements.email.focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    const body = {
+      website_url: val('website_url'),
+      name: val('name'),
+      email: val('email'),
+      handle: val('handle'),
+      business: val('business'),
+      mainOffer: val('mainOffer'),
+      links: val('links'),
+      noFunnelYet: document.getElementById('noFunnelYet').checked,
+      whereFound: allChecked('whereFound'),
+      firstStep: checked('firstStep'),
+      afterFreebie: checked('afterFreebie'),
+      lastWalked: checked('lastWalked'),
+      emailFrequency: checked('emailFrequency'),
+      followUp: checked('followUp'),
+      newSubscribers: checked('newSubscribers'),
+      dropOff: val('dropOff'),
+      fixOneThing: val('fixOneThing'),
+      openToOffer: checked('openToOffer'),
+      sendVia: checked('sendVia'),
+      comingUp: val('comingUp'),
+      // Also folded into anythingElse so it reaches Notion even before the endpoint saves comingUp.
+      anythingElse: [val('comingUp') ? 'Coming up: ' + val('comingUp') : '', val('anythingElse')].filter(Boolean).join('\n\n'),
+      submittedAt: new Date().toISOString(),
+    };
+
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+
+      if (res.ok) {
+        if (spots) renderDoors(Math.min(spots.taken + 1, spots.total), spots.total, true);
+        const via = { 'Instagram DM': 'your Instagram DMs', 'LinkedIn DM': 'your LinkedIn messages' }[body.sendVia] || 'your inbox';
+        document.getElementById('send-via-text').textContent = via;
+        form.style.display = 'none';
+        successState.classList.add('visible');
+        successState.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        throw new Error('Bad response');
+      }
+    } catch {
+      showError('Something went wrong and your answers didn\'t send. Please try again, or message me on Instagram.');
+      submitBtn.disabled = false;
+      submitBtn.textContent = spots && spots.left === 0 ? BUTTON_TEXT_FULL : BUTTON_TEXT;
+    }
+  });
+</script>
+
+</body>
+</html>
